@@ -1,1 +1,0 @@
-![](https://www.kassowrobots.com/assets/img/logo/KR-logo-RGB-neg_.svg)
